@@ -1,0 +1,8 @@
+- name: Download OpenSSH
+  hosts: all
+  become: yes
+  tasks:
+  - name:  
+    apt:
+      name: openssh-server
+      state: present 
